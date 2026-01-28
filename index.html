@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>食物选择器 - 网页版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🍽️ 食物选择器</h1>
+        
+        <div class="wheel-container">
+            <svg class="wheel" id="wheel" width="400" height="400" viewBox="0 0 400 400">
+                <!-- 转盘分区将通过JavaScript动态生成 -->
+            </svg>
+            <div class="pointer"></div>
+        </div>
+        
+        <div class="result" id="result">
+            点击开始按钮旋转转盘
+        </div>
+        
+        <button class="spin-btn" id="spinBtn">开始</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
